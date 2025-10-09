@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'popinns',sans-serif;
+}
+
+body{
+    background-color: aliceblue;
+    color: #222;
+    line-height: 1.6;
+}
+
+header{
+    background-color: #243447;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1{
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+
+header p{
+    font-size: 1rem;
+    margin-top: 8px;
+    opacity:0.9;
+}
+
+section{
+    max-width: 900px;
+    background: white;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#squad-info img{
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+table{
+    width: 50%;
+    border-collapse: collapse;
+    font-family: Arial;
+}
+
+
+th,td{
+    border: 1px solid #720909;
+    padding: 5px;
+    text-align: center;
+}
+
+th{
+    background-color: var(--primary-bg);
+    color: white;
+    font-weight: 500;  
+}
+
+footer{
+    background-color: lavender;
+    color: #222;
+    text-align: center;
+    padding: 15;
+    font-size: 0.9rem;
+}
+
+#members{
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--primary-bg);
+    margin: 40px 0;
+}
+
+a{
+    color: var(--primary-bg);
+    text-decoration: none;
+    font-weight: 500;
+}
+a.hover{
+    color: var(--accent-color);
+}
+@media(max-width:768px){
+    header{
+        padding:30px 10px;
+
+    }
+    header h1{
+        font-size: 1.8rem;
+    }
+    section{
+        padding: 30px 15px;
+    }
+}
+.member-theme header{
+    background-color: #720909;
+    color: whitesmoke;
+    text-align: center;
+    padding: 30px 15px;
+}
+.member-theme hearder h1{
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+.member-theme footer{
+    background-color: #800046;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.9rem;
+
+}
